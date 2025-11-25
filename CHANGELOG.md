@@ -1,10 +1,11 @@
+## [1.0.0+2] (unreleased)
 
-	# Changelog
+- fix: Update package imports to use scratch_card_flutter in example app
 
-	## 1.0.0+1 — First release
+## [1.0.0+2]
 
-	- Initial implementation of `ScratchCard` widget and example app (scratch-to-reveal UI, configurable `revealThreshold`, `brushSize`, and `coverColor`).
+ - Added MIT License
 
-	## 1.0.0+2 — First release
-    
-    - Added MIT License
+## [1.0.0+1]
+
+- Initial implementation of `ScratchCard` widget and example app (scratch-to-reveal UI, configurable `revealThreshold`, `brushSize`, and `coverColor`).
